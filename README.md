@@ -11,7 +11,11 @@ copy is for evaluation and gives no right to redistribute it.
 phone, send yourself this address and open it there:
 **github.com/robmcclure/inkwell-releases**
 
-Current version: **1.70.0**
+<img src="download-qr.png" alt="QR code that opens this page" width="160">
+
+This page's QR code, for opening it on another device.
+
+Current version: **1.71.0**
 
 ## See it first
 
@@ -50,8 +54,8 @@ To confirm a download is exactly the published file, compare its SHA-256 fingerp
 one below. On a Mac: `shasum -a 256 <file>` in Terminal. On Windows: `certutil -hashfile <file>
 SHA256` in Command Prompt.
 
-- Mac (`Inkwell-mac-arm64.dmg`, 1.70.0): `2142e8dc129af30536aa5d4949621cc3b16f466217b116e23e05d92a9ebeab21`
-- Windows (`Inkwell-Setup-windows-x64.exe`, 1.70.0): `9f3d11c40ed16da2d0f3d7cba404960bb30291c83e2bb63c543c2a6cffbcd133`
+- Mac (`Inkwell-mac-arm64.dmg`, 1.71.0): `89fdc896b25e18047e673dd3bf06926d081b5a14af33e742c7dda510ec9ef57f`
+- Windows (`Inkwell-Setup-windows-x64.exe`, 1.71.0): `cb453737e0876bb7e4414961c0e83b5e5000306f14763a7e5e53881b7a1b4358`
 
 ## Privacy
 
