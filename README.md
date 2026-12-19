@@ -15,7 +15,7 @@ phone, send yourself this address and open it there:
 
 This page's QR code, for opening it on another device.
 
-Current version: **1.72.0**
+Current version: **1.73.0**
 
 ## See it first
 
@@ -54,8 +54,8 @@ To confirm a download is exactly the published file, compare its SHA-256 fingerp
 one below. On a Mac: `shasum -a 256 <file>` in Terminal. On Windows: `certutil -hashfile <file>
 SHA256` in Command Prompt.
 
-- Mac (`Inkwell-mac-arm64.dmg`, 1.72.0): `cb852ef4f3fdcd88660db81af5f7b43b84cd31b094bdf8c02691efa29f16ec67`
-- Windows (`Inkwell-Setup-windows-x64.exe`, 1.72.0): `dee36172e2f35aae8b173b5d4dc2f9402df37064b8b806f5cbc48fde18b78721`
+- Mac (`Inkwell-mac-arm64.dmg`, 1.73.0): `24c34e9ccf2bf1a734e743c7c88b4402e0103aa09443252632c507a2416d6f67`
+- Windows (`Inkwell-Setup-windows-x64.exe`, 1.73.0): `87c78d43453f744e81f735c8119dae84b96ffb481695c52a73cbadf6baa9a45b`
 
 ## Privacy
 
