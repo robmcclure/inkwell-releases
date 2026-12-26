@@ -19,7 +19,7 @@ Current version: **1.74.0**
 
 ## See it first
 
-A 7-minute tour of Inkwell, with no sound. It plays in your browser or on your phone.
+A short tour of Inkwell, with captions and no sound. It plays in your browser or on your phone.
 
 [![Watch the Inkwell demo](demo/poster.jpg)](https://robmcclure.github.io/inkwell-releases/demo/)
 
