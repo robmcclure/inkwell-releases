@@ -1,10 +1,8 @@
 # Testing Inkwell on Windows
 
 Thanks for trying this. Inkwell is a personal project — one person's fountain pen tracker, not a
-product — and **this is the first Windows build that has ever run.** Everything up to now has been
-Mac-only, so you're likely to find things nobody has seen.
-
-That makes you useful. Be blunt about anything that looks wrong.
+product. The Windows version is newer than the Mac one and has had less use, so you may find things
+nobody has seen. Be blunt about anything that looks wrong.
 
 The full user guide is inside the app, under **Help**.
 
