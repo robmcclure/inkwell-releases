@@ -2,10 +2,10 @@
 
 A fountain pen collection tracker for your own computer. Your collection stays on your machine.
 
-**Inkwell is in private testing, and these builds are for invited testers only.** If you were
-sent here, thank you. Please don't pass this page or the downloads on; if someone else would like
-to try it, ask them to get in touch at hello@inkwell-the-app.com. Inkwell is proprietary: receiving a
-copy is for evaluation and gives no right to redistribute it.
+**Inkwell is in public testing, and anyone is welcome to try it.** It's free for now. I may ask for
+donations or charge for it in the future, but if you try it now, you'll keep getting updates for
+free until then. Questions or problems: hello@inkwell-the-app.com. Inkwell is proprietary, so please share
+this page rather than copies of the app.
 
 **Open this page on the computer you're installing on.** If you scanned the QR code with your
 phone, send yourself this address and open it there:
